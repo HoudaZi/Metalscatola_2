@@ -1,0 +1,17 @@
+# ملفات Node.js / React
+node_modules/   
+build/
+dist/  
+.env  
+
+# ملفات Laravel / PHP
+vendor/
+.env 
+
+#la base de donnes
+*.sql   
+*.sqlite  
+
+#
+.DS_Store          # macOS
+Thumbs.db          # Windows
