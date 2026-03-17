@@ -2,14 +2,14 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Topbar from './components/Navbar'
 import Form from './components/Form'
-import Dashboard from './pages/Dashboard'
+
 
 // pages
 import Historique from "./pages/Historique"
+import Dashboard from './pages/Dashboard'
 import ExcelImporter from "./pages/ImportExcel"
-
-// Pages placeholders
-function TableLast() { return <h1>Dernier Excel</h1> }
+import TableLast from './pages/TableLast'
+import Statistiques from './pages/Statistiques'
 
 function App() {
 
@@ -24,6 +24,7 @@ function App() {
               <Route path="/import_excel" element={<ExcelImporter />} />
               <Route path="/table_last" element={<TableLast />} />
               <Route path="/historique" element={<Historique />} />
+              <Route path="/Statistiques" element={<Statistiques />} />
             </Routes>
           </div>
         </Router>

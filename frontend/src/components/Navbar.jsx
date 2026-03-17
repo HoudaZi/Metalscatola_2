@@ -44,7 +44,7 @@ export default function Topbar() {
               <li className="nav-item">
                 <Link className="nav-link" to="/historique">Historique</Link>
               </li>
-              <Link className="btn btn-warning" to="/dashboard">Statistiques</Link>
+              <Link className="nav-link" to="/Statistiques">Statistiques</Link>
             </ul>
           </div>
         </div>
