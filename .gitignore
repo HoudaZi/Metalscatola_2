@@ -4,7 +4,7 @@ build/
 dist/  
 .env  
 
-# ملفات Laravel / PHP
+
 vendor/
 .env 
 
@@ -13,5 +13,5 @@ vendor/
 *.sqlite  
 
 #
-.DS_Store          # macOS
-Thumbs.db          # Windows
+.DS_Store         
+Thumbs.db     

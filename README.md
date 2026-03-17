@@ -19,8 +19,12 @@ Application de gestion développée avec React pour le frontend et Laravel pour 
 - `uml/` → diagrammes UML (use case, class, sequence)  
 
 ## Installation
-
+-**###################################################################**
 ### Backend (Laravel)
 
 
+-**###################################################################**
 ### Frontend(React)
+- **react-router-dom**
+- **istaller-bibloiteque-axios**
+-**,**
