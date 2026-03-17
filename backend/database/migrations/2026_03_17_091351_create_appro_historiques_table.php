@@ -13,6 +13,15 @@ return new class extends Migration
     {
         Schema::create('appro_historiques', function (Blueprint $table) {
             $table->id();
+            $table->string('ref');
+            $table->string('description')->nullable();
+            $table->string('format', 10);
+            $table->string('client')->nullable();
+            $table->integer('stock_pf')->default(0);
+            $table->integer('stock_fb')->default(0);
+            $table->integer('arrivage')->default(0);
+            $table->integer('cde_italie')->default(0);
+            $table->string('action', 50); // INSERT / UPDATE / DELETE
             $table->timestamps();
         });
     }
