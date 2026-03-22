@@ -2,7 +2,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Topbar from './components/Navbar'
 import Form from './components/Form'
-
+import Footer from './components/Footer'
 
 // pages
 import Historique from "./pages/Historique"
@@ -10,6 +10,7 @@ import Dashboard from './pages/Dashboard'
 import ExcelImporter from "./pages/ImportExcel"
 import TableLast from './pages/TableLast'
 import Statistiques from './pages/Statistiques'
+
 
 function App() {
 
@@ -27,7 +28,12 @@ function App() {
               <Route path="/Statistiques" element={<Statistiques />} />
             </Routes>
           </div>
+             <Footer/>
         </Router>
+        <div>
+
+        </div>
+     
     </div>
 
   )

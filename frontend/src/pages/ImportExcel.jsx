@@ -21,6 +21,7 @@ export default function ExcelImporter() {
         { key: "cde_italie", label: "CDE ITALIE" },
         { key: "couverture", label: "COUVERTURE" },
     ]
+    
     const handleFile = (e) => {
         const f = e.target.files[0]
         setFile(f)
@@ -51,7 +52,7 @@ export default function ExcelImporter() {
 
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:8000/api/import-excel", {
+      const res = await fetch("http://127.0.0.1:8000/import-excel", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ rows: mappedData }),

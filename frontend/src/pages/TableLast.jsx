@@ -7,7 +7,7 @@ export default function TableLast(){
 
     useEffect(()=>{
 
-    axios.get("http://localhost:8000/api/last-excel")
+    axios.get("http://127.0.0.1:8000/api/last-excel")
     .then(res=>setData(res.data))
     .catch(err=>console.log(err))
 

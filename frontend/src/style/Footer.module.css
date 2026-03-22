@@ -1,0 +1,33 @@
+/* Footer container */
+.footer {
+  background-color: #fcfcfb; /* لون أزرق Bootstrap */
+  color: rgb(46, 46, 46);
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+/* Links داخل footer */
+.footer a {
+  color: #ca0808; /* لون أصفر */
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+/* Responsive: في الهاتف */
+@media (max-width: 576px) {
+  .footer {
+    font-size: 12px;
+  }
+
+  .footer a {
+    display: block;
+    margin: 5px 0;
+  }
+}
