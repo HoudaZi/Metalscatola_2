@@ -103,8 +103,6 @@ const exportPDF = () => {
   return (
     <div className={`container-fluid ${styles.statsContainer}`}>
       <h2 className="mb-4">Analyse des Stocks en Temps Réel</h2>
-
-      {/* ✅ Widgets */}
       <div className={styles.topWidgets}>
         <div className={styles.widgetCard}>
           <small>Total Références</small>
@@ -122,8 +120,8 @@ const exportPDF = () => {
         </div>
       </div>
 
-      {/* ✅ Charts */}
-      <div className={styles.chartsGrid}>
+      <div className={`container ${styles.chartsGrid}`}>
+
         <div className={styles.chartWrapper}>
           <h5>Répartition par Format</h5>
           <Bar data={barData} />
@@ -133,25 +131,23 @@ const exportPDF = () => {
           <h5>Proportion PF vs FB</h5>
           <Doughnut data={doughnutData} />
         </div>
+        
       </div>
+
+
+
       <div className={styles.chartWrapper}>
-  <h5>Evolution du Stock</h5>
-  <Line data={lineData} />
-</div>
-<h4>
-  {((stats.total_pf / (stats.total_pf + stats.total_fb)) * 100 || 0).toFixed(1)}%
-</h4>
-<small>PF Ratio</small>
+        <h5>Evolution du Stock</h5>
+        <Line data={lineData} />
+      </div>
+      <h4>
+        {((stats.total_pf / (stats.total_pf + stats.total_fb)) * 100 || 0).toFixed(1)}%
+      </h4>
+      <small>PF Ratio</small>
 
-<button onClick={exportPDF} className="btn btn-primary mb-3">
-  Export PDF
-</button>
-
-<div id="dashboard">
-  {/* هنا charts و widgets ديالك */}
-</div>
+      <button onClick={exportPDF} className="btn btn-primary mb-3">
+        Export PDF
+      </button>
     </div>
-
-    
-  );
+  )
 }

@@ -36,7 +36,6 @@ export default function Dashboard() {
         </div>
       </div>
 
-      {/* أزرار الوصول السريع */}
       <div className="row mb-5 text-center">
         <div className="col-md-6">
           <Link to="/form" className={styles.btnMainRed}>
@@ -50,7 +49,6 @@ export default function Dashboard() {
         </div>
       </div>
 
-      {/* جدول العمليات الأخيرة */}
       <div className="card shadow-sm">
         <div className="card-header bg-white">
           <h5 className="mb-0">Dernières Activités</h5>

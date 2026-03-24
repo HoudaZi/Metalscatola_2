@@ -30,19 +30,18 @@ export default function Historique() {
   // Debounce search
   useEffect(() => {
     const delay = setTimeout(() => {
-      fetchHistorique();
-    }, 500);
+      fetchHistorique()
+    }, 500)
 
     return () => clearTimeout(delay)
   }, [search, formatFilter])
 
   return (
     <div className="container mt-4">
-      <div className="card shadow p-4">
-
+      <div className="card p-4">
+        
         <h2 className="title">📊 Historique des imports</h2>
 
-        {/* Search */}
         <input
           type="text"
           placeholder="🔍 Rechercher REF, description ou client..."

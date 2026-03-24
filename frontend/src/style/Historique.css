@@ -11,7 +11,6 @@
   background: #ffffff;
 }
 
-/* Inputs */
 .form-control,
 .form-select {
   border-radius: 12px;
@@ -30,7 +29,6 @@
   box-shadow: 0 0 8px rgba(25, 135, 84, 0.3);
 }
 
-/* Table */
 .table {
   border-radius: 15px;
   overflow: hidden;
@@ -50,7 +48,6 @@
   vertical-align: middle;
 }
 
-/* Hover */
 .table tbody tr {
   transition: 0.2s;
 }
@@ -60,27 +57,24 @@
   transform: scale(1.01);
 }
 
-/* Badge */
 .badge {
   font-size: 14px;
   padding: 6px 10px;
   border-radius: 10px;
 }
 
-/* Spinner */
 .spinner-border {
   display: block;
   margin: 30px auto;
 }
 
-/* Empty */
 .text-center {
   padding: 20px;
   color: #888;
   font-style: italic;
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
   .table {
     font-size: 13px;

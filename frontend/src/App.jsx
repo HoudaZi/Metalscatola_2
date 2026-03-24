@@ -10,6 +10,7 @@ import Dashboard from './pages/Dashboard'
 import ExcelImporter from "./pages/ImportExcel"
 import TableLast from './pages/TableLast'
 import Statistiques from './pages/Statistiques'
+import LivraisonTable from './pages/livraison'
 
 
 function App() {
@@ -20,11 +21,12 @@ function App() {
           <Topbar />
           <div className="container mt-4">
             <Routes>
-              <Route path="/" element={<Dashboard />} />
+              <Route path="/" element={<Dashboard/>}/>
               <Route path="/form" element={<Form />} />
               <Route path="/import_excel" element={<ExcelImporter />} />
               <Route path="/table_last" element={<TableLast />} />
               <Route path="/historique" element={<Historique />} />
+              <Route path="/livraison" element={<LivraisonTable/>} />
               <Route path="/Statistiques" element={<Statistiques />} />
             </Routes>
           </div>

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import * as XLSX from "xlsx";
+import styles from "../style/ExcelImporter.module.css"
 
 export default function ExcelImporter() {
     const [file, setFile] = useState(null)
@@ -46,11 +47,11 @@ export default function ExcelImporter() {
 
     const mappedData = data.map(row => {
       const obj = {};
-      dbColumns.forEach(col => obj[col.key] = mapping[col.key] ? row[mapping[col.key]] || "" : "");
+      dbColumns.forEach(col => obj[col.key] = mapping[col.key] ? row[mapping[col.key]] || "" : "")
       return obj;
     });
 
-    setLoading(true);
+    setLoading(true)
     try {
       const res = await fetch("http://127.0.0.1:8000/import-excel", {
         method: "POST",
@@ -66,10 +67,50 @@ export default function ExcelImporter() {
     setLoading(false)
   }
 
+  const handleDrop = (e) => {
+    e.preventDefault()
+    const f = e.dataTransfer.files[0]
+    handleFile({ target: { files: [f] } })
+  }
+
+  const handleDragOver = (e) => {
+    e.preventDefault()
+  }
+
   return (
     <div className="container mt-4">
-      <h2>Importer un fichier Excel</h2>
-      <input type="file" onChange={handleFile} accept=".xlsx,.xls,.csv" className="form-control mb-3" />
+      <h2><i class="fas fa-cloud-upload-alt"></i> Importer un fichier Excel</h2>
+      <p>
+        Chargez un fichier Excel (.xlsx, .xls, .csv) pour importer les données dans la base
+      </p>
+
+      
+      <div className={styles['upload-box']}>
+        <input
+          type="file"
+          id="fileInput"
+          onChange={handleFile}
+          accept=".xlsx,.xls,.csv"
+          hidden
+        />
+        <label htmlFor="fileInput" className={styles['upload-label']}>
+          <div className={styles['upload-content']}>
+            <div className={styles.icon}>📄</div>
+              <p>
+                Glissez votre fichier ici ou{" "}
+                <span className={styles.link}>cliquez pour parcourir</span>
+              </p>
+              <small>
+                Formats acceptés : .xlsx, .xls, .csv — Taille max : 10 Mo
+              </small>
+            </div>
+        </label>
+      </div>
+
+
+
+
+
       {file && <p>Fichier sélectionné: {file.name}</p>}
 
       {data.length > 0 && (
@@ -110,6 +151,8 @@ export default function ExcelImporter() {
           <pre>{JSON.stringify(result, null, 2)}</pre>
         </div>
       )}
+
+      
     </div>
   );
 }
