@@ -12,7 +12,7 @@ export default function TableLast() {
     setLoading(true)
     setError("")
     try {
-      const res = await axios.get("http://127.0.0.1:8000/api/last-excel")
+      const res = await axios.get("http://127.0.0.1:8000/last_excel")
       setData(res.data)
     } catch (err) {
       console.error(err)
@@ -29,7 +29,7 @@ export default function TableLast() {
     <div className="container mt-4">
       <div className="card shadow p-4">
 
-        <h2 className="title"><i class="fas fa-cloud-upload-alt"></i> Dernier Excel Importé</h2>
+        <h2 className="title"><i className="fas fa-cloud-upload-alt"></i> Dernier Excel Importé</h2>
 
         {error && <div className="alert alert-danger">{error}</div>}
 

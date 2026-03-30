@@ -27,4 +27,6 @@ Application de gestion développée avec React pour le frontend et Laravel pour 
 ### Frontend(React)
 - **react-router-dom**
 - **istaller-bibloiteque-axios**
--**,**
+-**xlsx**
+-**react-chartjs-2**
+-**chart.js**

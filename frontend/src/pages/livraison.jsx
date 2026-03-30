@@ -2,18 +2,18 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 
 export default function LivraisonTable() {
-    const [rows, setRows] = useState([]);
+    const [rows, setRows] = useState([])
 
     useEffect(()=>{
-        axios.get("http://127.0.0.1:8000/api/livraisons")
+        axios.get("http://127.0.0.1:8000/livraisons")
              .then(res=>setRows(res.data))
-             .catch(console.error);
-    },[]);
+             .catch(console.error)
+    },[])
 
     const handleLivraison = (ref, value) => {
-        axios.post("http://127.0.0.1:8000/api/livraison", {ref, livraison: parseInt(value)})
+        axios.post("http://127.0.0.1:8000/livraison", {ref, livraison: parseInt(value)})
              .then(()=>alert("Livraison appliquée"))
-             .catch(console.error);
+             .catch(console.error)
     }
 
     return (

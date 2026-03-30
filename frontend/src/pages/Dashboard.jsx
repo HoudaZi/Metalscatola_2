@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export default function Dashboard() {
   return (
-    <div className={`container mt-4 ${styles.dashboardContainer}`}>
+    <div className={`container-fluid mt-4 ${styles.dashboardContainer}`}>
       <div className={styles.welcomeHeader}>
         <h1>Bonjour, Administrateur</h1>
         <p>Bienvenue sur votre tableau de bord Metalscatola</p>
@@ -39,12 +39,12 @@ export default function Dashboard() {
       <div className="row mb-5 text-center">
         <div className="col-md-6">
           <Link to="/form" className={styles.btnMainRed}>
-            <i class="fas fa-plus"></i>Ajouter un Produit
+            <i className="fas fa-plus"></i>Ajouter un Produit
           </Link>
         </div>
         <div className="col-md-6">
           <Link to="/import_excel" className={styles.btnMainDark}>
-            <i class="fas fa-cloud-upload-alt"></i> Importer un fichier Excel
+            <i className="fas fa-cloud-upload-alt"></i> Importer un fichier Excel
           </Link>
         </div>
       </div>

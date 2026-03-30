@@ -6,14 +6,18 @@ import logo from '../assets/logo.png';
 import styles from '../style/Header.module.css';
 
 
+
 export default function Topbar() {
-  const [lastExcelCount, setLastExcelCount] = useState(0);
-  // fetch data from Laravel backend
+  const [lastExcelCount, setLastExcelCount] = useState(0)
+
   useEffect(() => {
-    axios.get("http://127.0.0.1:8000/excel-count")
-      .then(res => setLastExcelCount(res.data.count))
-      .catch(err => console.error(err))
+    axios.get("http://127.0.0.1:8000/excel_count")
+      .then(res => {
+        setLastExcelCount(res.data.total)
+      })
+      .catch(err => console.error("API ERROR:", err))
   }, [])
+
 
   return (
     <header className={`container-fluid ${styles.header}`}>
@@ -31,7 +35,6 @@ export default function Topbar() {
             <span className="navbar-toggler-icon"></span>
           </button>
 
-          {/* Navbar links */}
           <div className="collapse navbar-collapse" id="navbarNav">
             <ul className="navbar-nav ms-auto">
               <li className="nav-item">

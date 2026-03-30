@@ -120,18 +120,17 @@ const exportPDF = () => {
         </div>
       </div>
 
-      <div className={`container ${styles.chartsGrid}`}>
-
-        <div className={styles.chartWrapper}>
+      <div className={`container-md row m-2 ${styles.chartsGrid}`}>
+        <div className={`col-7 ${styles.chartWrapper}`}>
           <h5>Répartition par Format</h5>
           <Bar data={barData} />
         </div>
 
-        <div className={styles.chartWrapper}>
+        <div className={`col-4 ms-3 ${styles.chartWrapper}`}>
           <h5>Proportion PF vs FB</h5>
           <Doughnut data={doughnutData} />
         </div>
-        
+
       </div>
 
 
@@ -141,7 +140,10 @@ const exportPDF = () => {
         <Line data={lineData} />
       </div>
       <h4>
-        {((stats.total_pf / (stats.total_pf + stats.total_fb)) * 100 || 0).toFixed(1)}%
+        {isNaN((stats.total_pf / (stats.total_pf + stats.total_fb)) * 100) 
+          ? "0.0" 
+          : ((stats.total_pf / (stats.total_pf + stats.total_fb)) * 100).toFixed(1)
+        }%
       </h4>
       <small>PF Ratio</small>
 

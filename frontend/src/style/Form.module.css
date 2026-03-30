@@ -1,9 +1,9 @@
 /* Mini-cards pour stock et couverture */
-
-label{
-    
+.label{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    font-style: italic;
 }
-
 
 .statsCard {
     display: flex;
@@ -38,3 +38,4 @@ label{
     font-size: 18px;
     font-weight: 700;
 }
+

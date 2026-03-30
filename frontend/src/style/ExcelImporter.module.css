@@ -201,3 +201,28 @@ pre {
   color: #0369a1;
   font-size: 14px;
 }
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  /* justify-content: space-between; */
+}
+
+select{
+  background-color: #eaeaea;
+}
+
+.card{
+  border-radius: 15px;
+  border: 1px solid #e5e7eb;
+  transition: 0.2s;
+  background-color: #eaeaea;
+  width: 28%;
+  margin: 20px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
